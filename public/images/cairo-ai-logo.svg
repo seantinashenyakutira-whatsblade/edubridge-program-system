@@ -1,0 +1,11 @@
+<svg width="160" height="40" viewBox="0 0 160 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dots -->
+  <circle cx="12" cy="20" r="4" fill="#003D5C"/>
+  <rect x="20" y="12" width="8" height="16" rx="4" fill="#003D5C"/>
+  <rect x="32" y="8" width="8" height="24" rx="4" fill="#588B6B"/>
+  
+  <!-- Text: CairoAI -->
+  <text x="50" y="26" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a1a1a">
+    CairoAI
+  </text>
+</svg>
